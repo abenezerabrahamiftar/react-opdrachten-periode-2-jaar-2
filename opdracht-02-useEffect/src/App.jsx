@@ -1,12 +1,12 @@
+import Clock from './Components/Clock'; // Importeert Clock
 import './App.css'
 
 function App() {
-
   return (
     <>
-      <h1>Opdracht 2 - UseEffect</h1>
+      <Clock /> {/* Toont de klok */}
     </>
-  )
+  );
 }
 
-export default App
+export default App;
